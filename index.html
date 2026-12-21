@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <title>Minsoo Kim | ComSys Lab, Korea University</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 2027년 3월 입학 후: 아래 description과 og:description 문장에서도 incoming을 지웁니다 -->
 <meta name="description" content="Minsoo Kim (김민수) is an incoming integrated M.S./Ph.D. student in the Computer Architecture and System Software Lab (ComSys) at Korea University.">
 <meta name="author" content="Minsoo Kim">
 <link rel="canonical" href="https://minsoo-kim7.github.io/">
@@ -11,218 +12,138 @@
 <meta property="og:title" content="Minsoo Kim">
 <meta property="og:description" content="Incoming integrated M.S./Ph.D. student in the ComSys Lab at Korea University.">
 <meta property="og:url" content="https://minsoo-kim7.github.io/">
+<meta name="color-scheme" content="light dark">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<script>
-  // Apply a saved theme before first paint so the page does not flash.
-  try { var t = localStorage.getItem("theme"); if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
-</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&family=Libertinus+Mono&family=Libertinus+Serif:ital,wght@0,400;0,600;1,400&family=Libertinus+Serif+Display&family=Noto+Sans+KR:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400..600&family=IBM+Plex+Sans+KR:wght@500&display=swap">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 
-<a class="skip" href="#main">Skip to content</a>
+<!-- 페이지는 위에서부터 ① ~ ⑦ 구역으로 나뉩니다. 꺼 둔 구역은 주석 두 줄을 지우면 켜집니다 (README.md 참고). -->
 
-<div class="page" id="top">
+<main>
 
-  <header class="masthead">
-    <a class="masthead-name" href="#top">Minsoo Kim</a>
-    <nav aria-label="Sections">
-      <a href="#about">About</a>
-      <a href="#education">Education</a>
-      <!-- 아래 섹션을 켜면 해당 링크를 여기에 추가합니다:
-      <a href="#research">Research</a>
-      <a href="#publications">Publications</a>
-      -->
-    </nav>
-    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme">
-      <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.75a7.25 7.25 0 0 1 0 14.5z" fill="currentColor"/></svg>
-    </button>
+  <!-- ① 이름, 소속, 연락처 -->
+  <header>
+    <!-- 사진 (지금은 꺼 둠): 세로 4:5 사진을 assets/profile.jpg로 올린 뒤, 이 줄과 아래 "사진 끝" 줄을 지웁니다. 사진은 이름 위에 놓입니다.
+    <img class="photo" src="assets/profile.jpg" alt="Portrait of Minsoo Kim" width="320" height="400">
+    사진 끝 -->
+    <h1>Minsoo Kim <span lang="ko">김민수</span></h1>
+    <!-- 2027년 3월 입학 후: 아래 줄에서 "Incoming "을 지우고 integrated를 Integrated로 바꿉니다 -->
+    <p>Incoming integrated M.S./Ph.D. student</p>
+    <p><a href="https://comsys-lab.github.io/">Computer Architecture and System Software Lab (ComSys)</a></p>
+    <p>Department of Electrical and Computer Engineering, Korea University</p>
+    <!-- 이메일: 주소를 바꿀 때는 data-user(@ 앞), data-domain(@ 뒤), 그리고 그 뒤에 보이는 글자를 함께 고칩니다.
+         주소는 assets/site.js가 조립하므로 @가 들어간 주소를 여기에 그대로 적지 않습니다. -->
+    <p class="contact">
+      <a id="email" data-user="luke0107" data-domain="korea.ac.kr">luke0107 at korea.ac.kr</a>
+      <button class="copy" id="copy-email" type="button" hidden>Copy</button>
+    </p>
+    <!-- 링크 (지금은 꺼 둠): 켜려면 이 줄과 아래 "링크 끝" 줄을 지우고, 쓰지 않는 항목은 뺍니다.
+    <ul class="links">
+      <li><a href="https://github.com/Minsoo-Kim7">GitHub</a></li>
+      <li><a href="https://scholar.google.com/">Google Scholar</a></li>
+      <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+      <li><a href="assets/cv.pdf">CV (PDF)</a></li>
+    </ul>
+    링크 끝 -->
   </header>
 
-  <main id="main">
+  <!-- ② 소개 -->
+  <section class="about">
+    <!-- 2027년 3월 입학 후: 아래 두 문단을 현재형으로 고칩니다 (예: "I am an integrated M.S./Ph.D. student ...", "I received my B.S. ...") -->
+    <p>I am an incoming integrated M.S./Ph.D. student at Korea University, majoring in Computer Engineering in the Department of Electrical and Computer Engineering. In March 2027 I will join the Computer Architecture and System Software Lab (ComSys), advised by Prof. Yunho Oh.</p>
+    <p>I am completing my B.S. in Semiconductor Engineering at Korea University and will graduate in February 2027.</p>
+  </section>
 
-    <!-- ① 이름, 소속, 연락처 -->
-    <section class="title-block" aria-label="Profile">
-      <div class="title-text">
-        <h1>Minsoo Kim <span class="name-ko" lang="ko">김민수</span></h1>
-        <!-- 2027년 3월 입학 후: 아래 줄에서 "Incoming "을 지우고 integrated를 Integrated로 바꿉니다 -->
-        <p class="role">Incoming integrated M.S./Ph.D. student</p>
-        <p class="affil">
-          <a href="https://comsys-lab.github.io/">Computer Architecture and System Software Lab (ComSys)</a><br>
-          Department of Electrical and Computer Engineering, Korea University
-        </p>
-        <p class="contact">
-          <a class="email" id="email" href="#top" data-user="luke0107" data-domain="korea.ac.kr">luke0107 at korea.ac.kr</a>
-          <button class="copy" id="copy-email" type="button">Copy</button>
-        </p>
-        <!-- 링크 (지금은 꺼 둠): 켜려면 이 줄과 아래 "링크 끝" 줄을 지우고, 쓰지 않는 항목은 뺍니다.
-        <ul class="links">
-          <li><a href="https://github.com/Minsoo-Kim7">GitHub</a></li>
-          <li><a href="https://scholar.google.com/">Google Scholar</a></li>
-          <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
-          <li><a href="assets/cv.pdf">CV (PDF)</a></li>
-        </ul>
-        링크 끝 -->
-      </div>
-      <!-- 사진 (지금은 꺼 둠): 세로 4:5 사진을 assets/profile.jpg로 올린 뒤, 이 줄과 아래 "사진 끝" 줄을 지웁니다.
-      <img class="portrait" src="assets/profile.jpg" alt="Portrait of Minsoo Kim" width="336" height="420">
-      사진 끝 -->
-    </section>
+  <!-- ③ 연구 관심 분야 (지금은 꺼 둠): 켜려면 이 줄과 아래 "③ 끝" 줄을 지웁니다. <li> 한 줄이 주제 하나입니다.
+  <section id="research">
+    <h2>Research interests</h2>
+    <ul class="list">
+      <li>First topic</li>
+      <li>Second topic</li>
+    </ul>
+  </section>
+  ③ 끝 -->
 
-    <!-- ② Figure 1: 시스템 스택. 연구 분야가 정해지면 해당 칸의
-         class="cell"을 class="cell is-focus"(색 채움) 또는 class="cell is-next"(빗금)로 바꿉니다. -->
-    <figure class="teaser" aria-labelledby="fig1">
-      <div class="stack">
-        <div class="layer">
-          <p class="layer-name" id="l-work">Workloads</p>
-          <ul class="cells" aria-labelledby="l-work">
-            <li class="cell"><span>LLM inference</span></li>
-            <li class="cell"><span>DNN training</span></li>
-            <li class="cell"><span>Recommendation</span></li>
-            <li class="cell"><span>Vector search</span></li>
-          </ul>
+  <!-- ④ 논문 (지금은 꺼 둠): 켜려면 이 줄과 아래 "④ 끝" 줄을 지웁니다. <li> 블록 하나가 논문 한 편이고, 최신 논문을 맨 위에 둡니다.
+  <section id="publications">
+    <h2>Publications</h2>
+    <ul class="entries">
+      <li>
+        <p class="side">VENUE 2027</p>
+        <div>
+          <p class="title">Paper title</p>
+          <p><strong>Minsoo Kim</strong>, Coauthor Name, and Coauthor Name</p>
+          <p class="note"><i>Full name of the conference or journal</i>, 2027</p>
+          <p class="links"><a href="https://doi.org/">PDF</a> <a href="https://doi.org/">DOI</a></p>
         </div>
-        <div class="layer">
-          <p class="layer-name" id="l-sw">System software</p>
-          <ul class="cells" aria-labelledby="l-sw">
-            <li class="cell"><span>Operating system</span></li>
-            <li class="cell"><span>Runtime</span></li>
-            <li class="cell"><span>Compiler</span></li>
-            <li class="cell"><span>Simulator</span></li>
-          </ul>
+      </li>
+    </ul>
+  </section>
+  ④ 끝 -->
+
+  <!-- ⑤ 학력: <li> … </li> 블록 하나가 한 항목입니다. 최근 것을 위에 둡니다. -->
+  <section id="education">
+    <h2>Education</h2>
+    <ul class="entries">
+      <li>
+        <p class="side">From Mar 2027</p>
+        <div>
+          <p class="title">Integrated M.S./Ph.D. in Electrical and Computer Engineering</p>
+          <p class="note">Korea University. Major: Computer Engineering. Advisor: Prof. Yunho Oh</p>
         </div>
-        <p class="interface"><span>hardware–software interface</span></p>
-        <div class="layer">
-          <p class="layer-name" id="l-proc">Processors</p>
-          <ul class="cells" aria-labelledby="l-proc">
-            <li class="cell"><span>CPU</span></li>
-            <li class="cell"><span>GPU</span></li>
-            <li class="cell"><span>NPU</span></li>
-            <li class="cell"><span>PIM</span></li>
-          </ul>
+      </li>
+      <li>
+        <!-- 2027년 2월 졸업 후: 아래 줄의 " (expected)"를 지웁니다 -->
+        <p class="side">Feb 2027 (expected)</p>
+        <div>
+          <p class="title">B.S. in Semiconductor Engineering</p>
+          <p class="note">Korea University</p>
         </div>
-        <div class="layer">
-          <p class="layer-name" id="l-mem">Memory and storage</p>
-          <ul class="cells" aria-labelledby="l-mem">
-            <li class="cell"><span>DRAM</span></li>
-            <li class="cell"><span>CXL memory</span></li>
-            <li class="cell"><span>Flash</span></li>
-          </ul>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ⑥ 경력 (지금은 꺼 둠): 켜려면 이 줄과 아래 "⑥ 끝" 줄을 지웁니다. <li> 블록 하나가 한 항목입니다.
+  <section id="experience">
+    <h2>Experience</h2>
+    <ul class="entries">
+      <li>
+        <p class="side">2027 – 2028</p>
+        <div>
+          <p class="title">Role, organization</p>
+          <p class="note">Place. One sentence on what you did.</p>
         </div>
-      </div>
-      <figcaption id="fig1">
-        <b>Figure 1:</b> The system stack. ComSys works on both sides of the hardware–software interface, and I have not picked my focus yet.
-      </figcaption>
-      <!-- 연구 분야가 정해지면 위 figcaption 안의 문장을 아래로 바꿉니다:
-        <b>Figure 1:</b> The system stack.
-        <span class="key"><span class="swatch swatch-focus" aria-hidden="true"></span> Filled boxes</span> are my current focus.
-        <span class="key"><span class="swatch swatch-next" aria-hidden="true"></span> Hatched boxes</span> are topics I am starting to explore.
-      -->
-    </figure>
+      </li>
+    </ul>
+  </section>
+  ⑥ 끝 -->
 
-    <!-- ③ 소개 -->
-    <section class="section" id="about">
-      <h2>About</h2>
-      <div class="prose">
-        <!-- 2027년 3월 입학 후: 아래 두 문단을 현재형으로 고칩니다 (예: "I am an integrated M.S./Ph.D. student ...", "I received my B.S. ...") -->
-        <p>I am an incoming integrated M.S./Ph.D. student at Korea University, majoring in Computer Engineering in the Department of Electrical and Computer Engineering. In March 2027 I will join the Computer Architecture and System Software Lab (ComSys), advised by Prof. Yunho Oh.</p>
-        <p>I am completing my B.S. in Semiconductor Engineering at Korea University and will graduate in February 2027.</p>
-      </div>
-    </section>
+  <!-- ⑦ 스킬 (지금은 꺼 둠): 켜려면 이 줄과 아래 "⑦ 끝" 줄을 지웁니다. <li> 블록 하나가 한 줄입니다.
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="entries compact">
+      <li>
+        <p class="side">Languages</p>
+        <div><p>C, C++, Python</p></div>
+      </li>
+      <li>
+        <p class="side">Tools</p>
+        <div><p>Tool names</p></div>
+      </li>
+    </ul>
+  </section>
+  ⑦ 끝 -->
 
-    <!-- ④ 연구 주제 (지금은 꺼 둠): 켜려면 이 줄과 아래 "④ 끝" 줄을 지웁니다.
-    <section class="section" id="research">
-      <h2>Research</h2>
-      <div class="prose">
-        <article class="topic" id="topic-1">
-          <h3>Topic title</h3>
-          <p>Two or three sentences on the problem and what you study.</p>
-        </article>
-      </div>
-    </section>
-    ④ 끝 -->
+</main>
 
-    <!-- ⑤ 논문 (지금은 꺼 둠): 켜려면 이 줄과 아래 "⑤ 끝" 줄을 지웁니다. <li class="row"> 블록 하나가 논문 한 편이고, 최신 논문을 맨 위에 둡니다.
-    <section class="section" id="publications">
-      <h2>Publications</h2>
-      <ol class="rows" reversed>
-        <li class="row">
-          <p class="row-meta"><b>VENUE</b> 2027</p>
-          <div class="row-body">
-            <p class="row-title">Paper title</p>
-            <p><strong>Minsoo Kim</strong>, Coauthor Name, and Coauthor Name</p>
-            <p class="row-sub"><i>Full name of the conference or journal</i>, 2027.</p>
-            <p class="row-links"><a href="https://doi.org/">PDF</a><a href="https://doi.org/">DOI</a></p>
-          </div>
-        </li>
-      </ol>
-    </section>
-    ⑤ 끝 -->
-
-    <!-- ⑥ 학력 -->
-    <section class="section" id="education">
-      <h2>Education</h2>
-      <ul class="rows">
-        <li class="row">
-          <p class="row-meta">From Mar 2027</p>
-          <div class="row-body">
-            <p class="row-title">Integrated M.S./Ph.D. in Electrical and Computer Engineering</p>
-            <p class="row-sub">Korea University. Major: Computer Engineering. Advisor: Prof. Yunho Oh</p>
-          </div>
-        </li>
-        <li class="row">
-          <!-- 2027년 2월 졸업 후: 아래 줄의 " (expected)"를 지웁니다 -->
-          <p class="row-meta">Feb 2027 (expected)</p>
-          <div class="row-body">
-            <p class="row-title">B.S. in Semiconductor Engineering</p>
-            <p class="row-sub">Korea University</p>
-          </div>
-        </li>
-      </ul>
-    </section>
-
-    <!-- ⑦ 경력 (지금은 꺼 둠): 켜려면 이 줄과 아래 "⑦ 끝" 줄을 지웁니다.
-    <section class="section" id="experience">
-      <h2>Experience</h2>
-      <ul class="rows">
-        <li class="row">
-          <p class="row-meta">2027 – 2028</p>
-          <div class="row-body">
-            <p class="row-title">Role, organization</p>
-            <p class="row-sub">Place. One sentence on what you did.</p>
-          </div>
-        </li>
-      </ul>
-    </section>
-    ⑦ 끝 -->
-
-    <!-- ⑧ 스킬 (지금은 꺼 둠): 켜려면 이 줄과 아래 "⑧ 끝" 줄을 지웁니다.
-    <section class="section" id="skills">
-      <h2>Skills</h2>
-      <ul class="rows rows-tight">
-        <li class="row">
-          <p class="row-meta">Languages</p>
-          <div class="row-body"><p>C, C++, Python</p></div>
-        </li>
-        <li class="row">
-          <p class="row-meta">Tools</p>
-          <div class="row-body"><p>Tool names</p></div>
-        </li>
-      </ul>
-    </section>
-    ⑧ 끝 -->
-
-  </main>
-
-  <footer class="colophon">
-    <p>Last updated December 2026</p>
-    <p><a href="https://comsys-lab.github.io/">ComSys Lab, Korea University</a></p>
-  </footer>
-
-</div>
+<footer>
+  <!-- 내용을 고친 달로 바꿉니다 -->
+  <p>Last updated December 2026</p>
+</footer>
 
 <script src="assets/site.js"></script>
 </body>

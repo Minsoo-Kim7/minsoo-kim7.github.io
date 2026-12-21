@@ -44,9 +44,13 @@ Minsoo Kim의 개인 홈페이지 소스입니다. 이 저장소의 `main` 브�
 
 `<head>` 안의 `description`, `og:description` 문장에도 incoming이 들어 있으니 같이 고칩니다.
 
+## 색
+
+흰 배경에 고려대 크림슨을 섞어 씁니다. `assets/style.css` 맨 위 `:root` 블록에서 `--accent`가 이름, 구역 제목, 링크, 복사 버튼의 색이고, `--band`가 맨 위 띠의 색입니다.
+
 ## 다크 모드
 
-전환 버튼은 없습니다. 방문자 기기가 다크 모드이면 자동으로 어두운 색으로 보입니다. 어두운 색은 `assets/style.css`의 `@media (prefers-color-scheme: dark)` 블록에서 바꿉니다.
+전환 버튼은 없습니다. 방문자 기기가 다크 모드이면 자동으로 어두운 배경으로 보이고, 크림슨은 어두운 배경에서도 잘 읽히도록 밝게 바뀝니다. 어두운 색은 `assets/style.css`의 `@media (prefers-color-scheme: dark)` 블록에서 바꿉니다.
 
 ## 반영하기
 

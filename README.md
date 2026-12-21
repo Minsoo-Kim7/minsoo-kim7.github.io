@@ -52,4 +52,4 @@ GitHub 웹에서 파일을 열어 연필 아이콘으로 고친 뒤 Commit 하�
 
 ## 글꼴
 
-Google Fonts에서 IBM Plex Sans(영문)와 IBM Plex Sans KR(한글)을 불러옵니다. 둘 다 SIL Open Font License입니다. 글꼴을 불러오지 못하면 기기에 있는 기본 글꼴(맑은 고딕, Apple SD Gothic Neo 등)로 보입니다.
+Google Fonts에서 IBM Plex Sans를 불러옵니다. SIL Open Font License입니다. 글꼴을 불러오지 못하면 기기에 있는 기본 글꼴로 보입니다.

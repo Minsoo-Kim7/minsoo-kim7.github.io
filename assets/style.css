@@ -106,10 +106,9 @@ h1 {
 
 /* ---------- ② 소개 ---------- */
 
-main > .about { margin-top: 2.5rem; }
 .about p + p { margin-top: 1em; }
 
-/* ---------- ③ ~ ⑦ 구역 ---------- */
+/* ---------- ② ~ ⑦ 구역 ---------- */
 
 main > section { margin-top: 3.5rem; }
 
